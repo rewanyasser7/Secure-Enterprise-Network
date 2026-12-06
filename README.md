@@ -4,7 +4,7 @@ A Cisco Packet Tracer project demonstrating a secured, multi-site enterprise net
 
 ## Project contents
 
-- **`Secure-Enterprise-network.pkt`** — Cisco Packet Tracer network simulation
+- **`Secure-Enterprise-Network.pkt`** — Cisco Packet Tracer network simulation
 - **`Secure-Enterprise-Network-CCNA-Capstone.pdf`** — Capstone project document
 
 ## Network overview
