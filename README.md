@@ -1,4 +1,4 @@
-# Secure Enterprise Network — CCNA Capstone
+# Secure Enterprise Network — CCNA Final Project
 
 A Cisco Packet Tracer project demonstrating a secured, multi-site enterprise network with centralized network services and Internet connectivity.
 
@@ -36,6 +36,3 @@ The project includes a headquarters network and a branch connected through an ed
 ## Notes
 
 Packet Tracer models some device features differently from physical Cisco equipment. Results may vary by Packet Tracer version and device model.
-
-**[Your name]**  
-CCNA Capstone Project · **[Year]**
