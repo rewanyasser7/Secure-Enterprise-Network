@@ -35,4 +35,4 @@ The project includes a headquarters network and a branch connected through an ed
 
 ## Notes
 
-Packet Tracer models some device features differently from physical Cisco equipment. Results may vary by Packet Tracer version and device model.
+ Results may vary by Packet Tracer version and device model.
